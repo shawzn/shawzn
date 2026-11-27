@@ -8,8 +8,8 @@
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=plutohxm-sean&style=flat&color=00d4ff&label=Profile+Views)](https://github.com/plutohxm-sean)
-[![GitHub followers](https://img.shields.io/github/followers/plutohxm-sean?style=flat&logo=github&labelColor=0d1117&color=00d4ff&label=Followers)](https://github.com/plutohxm-sean)
+[![Profile Views](https://komarev.com/ghpvc/?username=plutohxm-sean&style=flat&color=00d4ff&label=Profile+Views)](https://github.com/shawzn)
+[![GitHub followers](https://img.shields.io/github/followers/plutohxm-sean?style=flat&logo=github&labelColor=0d1117&color=00d4ff&label=Followers)](https://github.com/shawzn)
 
 </div>
 
