@@ -8,8 +8,8 @@
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=plutohxm-sean&style=flat&color=00d4ff&label=Profile+Views)](https://github.com/shawzn)
-[![GitHub followers](https://img.shields.io/github/followers/plutohxm-sean?style=flat&logo=github&labelColor=0d1117&color=00d4ff&label=Followers)](https://github.com/shawzn)
+[![Profile Views](https://komarev.com/ghpvc/?username=shawzn&style=flat&color=00d4ff&label=Profile+Views)](https://github.com/shawzn)
+[![GitHub followers](https://img.shields.io/github/followers/shawzn?style=flat&logo=github&labelColor=0d1117&color=00d4ff&label=Followers)](https://github.com/shawzn)
 
 </div>
 
@@ -62,7 +62,7 @@ web       : hxms.web.id
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=plutohxm-sean&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=shawzn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" />
 
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=plutohxm-sean&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" />
 
@@ -70,7 +70,7 @@ web       : hxms.web.id
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=plutohxm-sean&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=ff6b35&currStreakLabel=00d4ff&sideLabels=888888&dates=555555)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=shawzn&theme=tokyonight&hide_border=true&background=0d1117&ring=00d4ff&fire=ff6b35&currStreakLabel=00d4ff&sideLabels=888888&dates=555555)](https://git.io/streak-stats)
 
 </div>
 
@@ -78,7 +78,7 @@ web       : hxms.web.id
 
 ## Contribution Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shawzn&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff)](https://github.com/plutohxm-sean)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=shawzn&theme=tokyo-night&hide_border=true&area=true&bg_color=0d1117&color=00d4ff&line=00d4ff&point=ffffff)](https://github.com/shawzn)
 
 ---
 
