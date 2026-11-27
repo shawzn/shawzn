@@ -64,7 +64,7 @@ web       : hxms.web.id
 
 <img height="160" src="https://github-readme-stats.vercel.app/api?username=shawzn&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=00d4ff&icon_color=00d4ff&text_color=c9d1d9" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=plutohxm-sean&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shawzn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00d4ff&text_color=c9d1d9" />
 
 </div>
 
